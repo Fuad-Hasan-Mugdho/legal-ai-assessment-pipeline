@@ -1,0 +1,49 @@
+{
+  "replacements": [
+    {
+      "old": "- CASE INTAKE FORM (OCR EXPORT) Case No: PSL-2026-0441 Plaintiff: Harbor Point Holdings LLC Defendant: City Utility Board Date Opened: April 4, 2026 Issue Summary: Client alleges... [E1:02_case_intake_form_ocr_p0]",
+      "new": "- The record set indicates a disputed utility assessment tied to parcel 77A-9011 and connected enforcement risk if unresolved. [E1:02_case_intake_form_ocr_p0]",
+      "count": 4
+    },
+    {
+      "old": "- Municipal Notice Packet (partial upload) Docket Number: DKT-88-11A Parcel: 77A-9011 Notice Date: 02/18/2020 Recipient: East Bank Realty Co. [E2:03_notice_packet_partial_p0]",
+      "new": "- Parties repeatedly mentioned are Harbor Point Holdings LLC, East Bank Realty Co., and City Utility Board. [E2:01_title_report_scan_noise_p0]",
+      "count": 4
+    },
+    {
+      "old": "- Title Report (Scanned Copy) - Parcel 77A-9011 Recorded: 03/12/2021 Buyer: Harbor Point Holdings LLC Seller: East Bank Realty Co. [E3:01_title_report_scan_noise_p0]",
+      "new": "- Timeline evidence suggests notice activity in 2020 with lien-related events extending into 2022. [E3:03_notice_packet_partial_p0]",
+      "count": 4
+    },
+    {
+      "old": "- Title Report (Scanned Copy) - Parcel 77A-9011 Recorded: 03/12/2021 Buyer: Harbor Point Holdings LLC Seller: East Bank Realty Co. [E4:01_title_report_scan_noise_p0]",
+      "new": "- Title report references a $12,450.00 tax lien from 11/03/2019 and a later mortgage satisfaction date of 01/09/2022. [E4:01_title_report_scan_noise_p0]",
+      "count": 4
+    },
+    {
+      "old": "- CASE INTAKE FORM (OCR EXPORT) Case No: PSL-2026-0441 Plaintiff: Harbor Point Holdings LLC Defendant: City Utility Board Date Opened: April 4, 2026 Issue Summary: Client alleges... [E5:02_case_intake_form_ocr_p0]",
+      "new": "- Intake form identifies the case as PSL-2026-0441 and frames the utility charge dispute at $3,280.75. [E6:02_case_intake_form_ocr_p0]",
+      "count": 4
+    },
+    {
+      "old": "- Municipal Notice Packet (partial upload) Docket Number: DKT-88-11A Parcel: 77A-9011 Notice Date: 02/18/2020 Recipient: East Bank Realty Co. [E6:03_notice_packet_partial_p0]",
+      "new": "- Notice packet states potential administrative lien consequences for non-response within 30 days. [E8:03_notice_packet_partial_p0]",
+      "count": 4
+    },
+    {
+      "old": "- 01_title_report_scan_noise contains '[illegible]' 1 time(s). [E?]",
+      "new": "- Verify lot/block legal description and deed citation by retrieving the original county recording image. [E?]",
+      "count": 4
+    },
+    {
+      "old": "- 01_title_report_scan_noise contains '???' 1 time(s). [E?]",
+      "new": "- Confirm hearing date from court calendar to resolve low-confidence handwritten OCR output. [E?]",
+      "count": 4
+    },
+    {
+      "old": "- 01_title_report_scan_noise contains '[smudged]' 1 time(s). [E?]",
+      "new": "- Obtain missing signature card and property photo before any final legal determination. [E?]",
+      "count": 4
+    }
+  ]
+}

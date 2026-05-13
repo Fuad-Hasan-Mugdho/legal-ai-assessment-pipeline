@@ -1,0 +1,11 @@
+{
+  "documents": 3,
+  "retrieved_passages": 3,
+  "retrieval_doc_diversity": 3,
+  "query_term_evidence_hit_rate": 0.733,
+  "baseline_citation_coverage": 1.0,
+  "learned_citation_coverage": 1.0,
+  "baseline_unsupported_claim_rate": 0.0,
+  "learned_unsupported_claim_rate": 0.0,
+  "replacement_adoption_rate": 0.709
+}

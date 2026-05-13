@@ -1,0 +1,92 @@
+[
+  {
+    "doc_id": "01_title_report_scan_noise",
+    "source_path": "samples/input/01_title_report_scan_noise.txt",
+    "structured_data": {
+      "dates": [
+        "03/12/2021",
+        "11/03/2019",
+        "08/14/2020",
+        "01/09/2022"
+      ],
+      "parcel_ids": [
+        "77A-9011"
+      ],
+      "case_numbers": [],
+      "money": [
+        "$12,450.00"
+      ],
+      "parties": [
+        "East Bank Realty Co. Observed encumbrances",
+        "Harbor Point Holdings LLC Seller"
+      ]
+    },
+    "extraction_quality": {
+      "raw_chars": 530,
+      "clean_chars": 526,
+      "unknown_markers": 3,
+      "symbol_noise": 3,
+      "quality_score": 0.954
+    },
+    "clean_text": "Title Report (Scanned Copy) - Parcel 77A-9011 Recorded: 03/12/2021 Buyer: Harbor Point Holdings LLC Seller: East Bank Realty Co. Observed encumbrances: 1) Tax lien filed 11/03/2019 in amount of $12,450.00. 2) Utility lien maybe released 08/14/2020, but stamp is [smudged]. Legal description line is partly unreadable: Lot 14, Block [illegible], River Bend Subdivision. Possible deed restriction reference: Book 233, Page ???. Notes from operator: - Old mortgage appears SATISFIED on 01/09/2022. - Boundary survey not attached."
+  },
+  {
+    "doc_id": "02_case_intake_form_ocr",
+    "source_path": "samples/input/02_case_intake_form_ocr.txt",
+    "structured_data": {
+      "dates": [
+        "April 4, 2026",
+        "05/22/2026",
+        "02/18/2020"
+      ],
+      "parcel_ids": [
+        "77A-9011"
+      ],
+      "case_numbers": [
+        "INTAKE"
+      ],
+      "money": [
+        "$3,280.75"
+      ],
+      "parties": [
+        "City Utility Board Date Opened",
+        "Harbor Point Holdings LLC Defendant"
+      ]
+    },
+    "extraction_quality": {
+      "raw_chars": 523,
+      "clean_chars": 520,
+      "unknown_markers": 1,
+      "symbol_noise": 0,
+      "quality_score": 0.985
+    },
+    "clean_text": "CASE INTAKE FORM (OCR EXPORT) Case No: PSL-2026-0441 Plaintiff: Harbor Point Holdings LLC Defendant: City Utility Board Date Opened: April 4, 2026 Issue Summary: Client alleges improper utility assessment attached to Parcel PIN: 77A-9011. Invoice amount disputed: $3,280.75 Hearing date appears as 05/22/2026 (handwritten, low confidence). Supporting facts: - Prior owner received notice on 02/18/2020. - Mailing address had typo: 115 N. Br0ad St (OCR uncertain char). - Internal note says supporting photo is [unclear]."
+  },
+  {
+    "doc_id": "03_notice_packet_partial",
+    "source_path": "samples/input/03_notice_packet_partial.txt",
+    "structured_data": {
+      "dates": [
+        "02/18/2020"
+      ],
+      "parcel_ids": [
+        "77A-9011"
+      ],
+      "case_numbers": [
+        "DKT-88-11A"
+      ],
+      "money": [
+        "$3,280.75"
+      ],
+      "parties": []
+    },
+    "extraction_quality": {
+      "raw_chars": 412,
+      "clean_chars": 409,
+      "unknown_markers": 2,
+      "symbol_noise": 0,
+      "quality_score": 0.961
+    },
+    "clean_text": "Municipal Notice Packet (partial upload) Docket Number: DKT-88-11A Parcel: 77A-9011 Notice Date: 02/18/2020 Recipient: East Bank Realty Co. The city assessed unpaid utility improvements totaling $3,280.75. Failure to respond within 30 days may result in administrative lien filing. Attachment checklist: - Proof of mailing: present - Signature card: missing - Property photo: ___ - Clerk initials: [illegible]"
+  }
+]

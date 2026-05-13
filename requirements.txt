@@ -1,0 +1,13 @@
+fastapi>=0.111.0
+uvicorn>=0.30.0
+python-multipart>=0.0.9
+streamlit>=1.35.0
+pytest>=8.2.0
+
+# Optional fallback for PDF parsing if pdftotext is unavailable.
+pypdf>=4.0.0
+
+# Optional OCR fallback for image-only PDFs or scanned image files.
+pdf2image>=1.17.0
+pytesseract>=0.3.10
+Pillow>=10.0.0

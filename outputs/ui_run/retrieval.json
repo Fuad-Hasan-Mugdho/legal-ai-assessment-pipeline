@@ -1,0 +1,27 @@
+{
+  "query": "Summarize parties, timeline, disputed amounts, and missing evidence.",
+  "query_terms": [
+    "amounts",
+    "and",
+    "disputed",
+    "evidence",
+    "missing",
+    "parties",
+    "summarize",
+    "timeline"
+  ],
+  "passages": [
+    {
+      "passage_id": "tmp3akqerkg_p0",
+      "doc_id": "tmp3akqerkg",
+      "score": 1.0769,
+      "text": "Municipal Notice Packet (partial upload) Docket Number: DKT-88-11A Parcel: 77A-9011 Notice Date: 02/18/2020 Recipient: East Bank Realty Co. The city assessed unpaid utility improvements totaling $3,280.75. Failure to respond within 30 days may result in administrative lien filing. Attachment checklist: - Proof of mailing: present - Signature card: missing - Property photo: ___ - Clerk initials: [illegible]"
+    },
+    {
+      "passage_id": "tmp8873dajm_p0",
+      "doc_id": "tmp8873dajm",
+      "score": 0.9474,
+      "text": "CASE INTAKE FORM (OCR EXPORT) Case No: PSL-2026-0441 Plaintiff: Harbor Point Holdings LLC Defendant: City Utility Board Date Opened: April 4, 2026 Issue Summary: Client alleges improper utility assessment attached to Parcel PIN: 77A-9011. Invoice amount disputed: $3,280.75 Hearing date appears as 05/22/2026 (handwritten, low confidence). Supporting facts: - Prior owner received notice on 02/18/2020. - Mailing address had typo: 115 N. Br0ad St (OCR uncertain char). - Internal note says supporting photo is [unclear]."
+    }
+  ]
+}
